@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Reflection</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      color: white;
+      font-family: 'Arial', sans-serif;
+      flex-direction: column;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #00ffcc;
+      text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc, 0 0 40px #00ffcc;
+      animation: pulse 3s infinite alternate;
+      margin-bottom: 60px;
+    }
+
+    @keyframes pulse {
+      0% { text-shadow: 0 0 10px #00ffcc; }
+      50% { text-shadow: 0 0 20px #00ffcc, 0 0 40px #00ffcc; }
+      100% { text-shadow: 0 0 10px #00ffcc; }
+    }
+
+    .mirror {
+      font-size: 1.5rem;
+      color: #ffffff80;
+      text-shadow: 0 0 5px #ffffff33;
+      transform: scaleY(-1);
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      padding: 15px 40px;
+      border: none;
+      background: #00ffcc;
+      color: black;
+      font-size: 1.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #00ffaa;
+      box-shadow: 0 0 20px #00ffcc, 0 0 40px #00ffcc;
+    }
+  </style>
+</head>
+<body>
+  <h1>The answer has always been in you.</h1>
+  <div class="mirror">.uoy ni neeb sah ti syawla sahrewsna ehT</div>
+
+  <a href="https://the-viral-wall.vercel.app/" class="btn">Unlock the Final Truth →</a>
+</body>
+</html>
